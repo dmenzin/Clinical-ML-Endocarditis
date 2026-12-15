@@ -1,0 +1,14 @@
+{
+  "original_repository": "SoppingBook/Precision-Medicine-BIOE5860",
+  "original_commit": "66828afaefdc99b39c3afbe474411ba614e2c021",
+  "original_date": "2026-11-06",
+  "original_entry_point": "analysis/v18/BE_ICD_LABS_v18.ipynb",
+  "original_notebook_blob_sha1": "c5984d3b3231765e2d0314ba928516c84266c0b4",
+  "source_branch": "codex/v18-interview-guide",
+  "adaptations": [
+    "Renamed entry point to Endocarditis_Clinical_ML_v18.ipynb.",
+    "Omitted historical recovery catalog and disabled historical recovery; retained fresh-build workflow.",
+    "Updated relative documentation links and synthetic demo notebook path.",
+    "Excluded legacy coursework and original history."
+  ]
+}
